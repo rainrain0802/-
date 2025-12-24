@@ -1,0 +1,7 @@
+{
+  "name": "Pink Dream Christmas",
+  "description": "A high-performance 3D Christmas experience featuring instanced geometry, AI hand gesture control, and a dreamlike pink sci-fi aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
